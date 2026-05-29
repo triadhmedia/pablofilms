@@ -44,7 +44,7 @@ export default function Header() {
           </div>
           <div className="flex flex-col">
             <span className="font-display font-black text-white text-lg tracking-tight uppercase leading-none">
-              Pablo<span className="text-gold-primary">Filmmaker</span>
+              Pablo<span className="text-gold-primary">Filmaker</span>
             </span>
             <span className="text-[10px] text-gray-500 uppercase tracking-widest leading-none font-mono mt-1">
               Curitiba / PR

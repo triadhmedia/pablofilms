@@ -16,12 +16,12 @@ export default function Footer() {
                 <span className="font-display font-black text-black text-base tracking-tighter">PF</span>
               </div>
               <span className="font-display font-black text-white text-lg tracking-tight uppercase leading-none">
-                Pablo<span className="text-gold-primary">Filmmaker</span>
+                Pablo<span className="text-gold-primary">Filmaker</span>
               </span>
             </a>
             
             <p className="text-sm text-gray-500 font-light leading-relaxed max-w-sm">
-              Pablo Filmmaker | Produção audiovisual em Curitiba. Estética cinematográfica refinada, narrativa estratégica e técnica premium para marcar sua história.
+              Pablo Filmaker | Produção audiovisual em Curitiba. Estética cinematográfica refinada, narrativa estratégica e técnica premium para marcar sua história.
             </p>
           </div>
 
@@ -94,7 +94,7 @@ export default function Footer() {
         {/* Lower row details */}
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-gray-600 font-mono">
           <span>
-            © {new Date().getFullYear()} PABLO FILMMAKER. TODOS OS DIREITOS RESERVADOS.
+            © {new Date().getFullYear()} PABLO FILMAKER. TODOS OS DIREITOS RESERVADOS.
           </span>
           <div className="flex gap-6">
             <span className="uppercase tracking-widest text-[9px]">CURITIBA / PR</span>
